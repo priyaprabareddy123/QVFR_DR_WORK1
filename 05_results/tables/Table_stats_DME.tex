@@ -1,0 +1,16 @@
+\begin{tabular}{lrrrrrr}
+\toprule
+comparison & mcnemar\_p & auc\_QVFN & auc\_other & delong\_p & wilcoxon\_f1\_p & friedman\_p \\
+\midrule
+QVFN vs Logistic regression & 1.000000 & 0.968278 & 0.953222 & 0.555842 & 0.875000 & NaN \\
+QVFN vs SVM-RBF & 0.774414 & 0.968278 & 0.980222 & 0.253726 & 0.500000 & NaN \\
+QVFN vs Random forest & 0.332306 & 0.968278 & 0.958667 & 0.408462 & 0.125000 & NaN \\
+QVFN vs XGBoost & 0.387695 & 0.968278 & 0.949611 & 0.086138 & 0.125000 & NaN \\
+QVFN vs k-NN & 0.753906 & 0.968278 & 0.950056 & 0.245698 & 0.625000 & NaN \\
+QVFN vs Classical fusion MLP & 0.687500 & 0.968278 & 0.972778 & 0.026640 & 0.500000 & NaN \\
+QVFN vs Quantum-kernel SVM & 0.753906 & 0.968278 & 0.975833 & 0.541318 & 0.312500 & NaN \\
+QVFN vs SVM-RBF (all selected features) & 1.000000 & 0.968278 & 0.984556 & 0.252939 & 1.000000 & NaN \\
+QVFN vs XGBoost (all selected features) & 1.000000 & 0.968278 & 0.976056 & 0.645688 & 0.750000 & NaN \\
+Friedman test across all models (F1 over folds) & NaN & NaN & NaN & NaN & NaN & 0.383827 \\
+\bottomrule
+\end{tabular}

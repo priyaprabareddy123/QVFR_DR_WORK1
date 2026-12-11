@@ -1,0 +1,31 @@
+\begin{tabular}{lllrll}
+\toprule
+task & model & trainable\_params & quantum\_params & train\_sec\_per\_fold & inference\_ms\_per\_eye \\
+\midrule
+DR & k-NN & n/a & 0.000000 & 0.12 ± 0.01 & 0.021 ± 0.004 \\
+DR & Logistic regression & n/a & 0.000000 & 0.26 ± 0.17 & 0.004 ± 0.000 \\
+DR & Classical fusion MLP & 1115.000000 & 0.000000 & 0.65 ± 0.06 & 0.004 ± 0.001 \\
+DR & Quantum-kernel SVM & n/a & 0.000000 & 1.12 ± 0.01 & 0.960 ± 0.106 \\
+DR & QVFN (proposed) & 1115.000000 & 72.000000 & 20.43 ± 2.97 & 0.614 ± 0.105 \\
+DR & Random forest & n/a & 0.000000 & 2.66 ± 0.07 & 0.810 ± 0.078 \\
+DR & SVM-RBF & n/a & 0.000000 & 0.13 ± 0.00 & 0.018 ± 0.006 \\
+DR & SVM-RBF (all selected features) & n/a & 0.000000 & 0.22 ± 0.01 & 0.042 ± 0.010 \\
+DR & XGBoost & n/a & 0.000000 & 0.52 ± 0.05 & 0.018 ± 0.002 \\
+DR & XGBoost (all selected features) & n/a & 0.000000 & 1.59 ± 0.17 & 0.022 ± 0.002 \\
+DME & k-NN & n/a & 0.000000 & 0.09 ± 0.01 & 0.019 ± 0.002 \\
+DME & Logistic regression & n/a & 0.000000 & 0.10 ± 0.00 & 0.004 ± 0.000 \\
+DME & Classical fusion MLP & 1082.000000 & 0.000000 & 0.67 ± 0.23 & 0.003 ± 0.000 \\
+DME & Quantum-kernel SVM & n/a & 0.000000 & 1.13 ± 0.06 & 1.172 ± 0.112 \\
+DME & QVFN (proposed) & 1082.000000 & 72.000000 & 34.61 ± 16.29 & 0.581 ± 0.070 \\
+DME & Random forest & n/a & 0.000000 & 2.61 ± 0.05 & 0.728 ± 0.040 \\
+DME & SVM-RBF & n/a & 0.000000 & 0.08 ± 0.00 & 0.010 ± 0.003 \\
+DME & SVM-RBF (all selected features) & n/a & 0.000000 & 0.15 ± 0.00 & 0.034 ± 0.008 \\
+DME & XGBoost & n/a & 0.000000 & 0.29 ± 0.02 & 0.010 ± 0.001 \\
+DME & XGBoost (all selected features) & n/a & 0.000000 & 0.52 ± 0.04 & 0.010 ± 0.001 \\
+all & segmentation (fundus\_seg\_ms\_per\_image) & NaN & NaN & NaN & 585.8 \\
+all & segmentation (oct\_seg\_ms\_per\_image) & NaN & NaN & NaN & 10.7 \\
+all & fundus encoder & 4013953.000000 & NaN & 76.0 ± 16.9 & 4.16 (per image) \\
+all & oct encoder & 11179077.000000 & NaN & 48.0 ± 10.8 & 1.90 (per image) \\
+all & QVFN circuit & 72 & NaN & depth 30, gates 72 & NaN \\
+\bottomrule
+\end{tabular}

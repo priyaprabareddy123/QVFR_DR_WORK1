@@ -1,0 +1,4 @@
+class,support,precision,sensitivity,specificity,f1
+No DR,293,0.963,0.881,0.915,0.92
+NPDR,70,0.417,0.614,0.824,0.497
+PDR,47,0.513,0.426,0.948,0.465
