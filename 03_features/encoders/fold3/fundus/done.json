@@ -1,0 +1,7 @@
+{
+  "epochs": 6,
+  "best_val_loss": 0.3233101963996887,
+  "train_seconds": 62.86578106880188,
+  "n_train_images": 1383,
+  "n_val_images": 63
+}
