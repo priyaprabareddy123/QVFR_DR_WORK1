@@ -1,0 +1,12 @@
+{
+  "n_qubits": 8,
+  "n_layers": 3,
+  "depth": 30,
+  "num_gates": 72,
+  "gate_types": {
+    "RY": 24,
+    "Rot": 24,
+    "CNOT": 24
+  },
+  "trainable_quantum_params": 72
+}
