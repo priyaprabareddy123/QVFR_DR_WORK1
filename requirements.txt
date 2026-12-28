@@ -1,0 +1,8 @@
+# Colab already provides torch, torchvision, numpy, pandas, scipy, scikit-learn, matplotlib, opencv.
+# The notebooks install the rest automatically:
+pennylane>=0.38
+timm>=0.9
+scikit-image>=0.21
+opencv-python-headless
+xgboost
+openpyxl
