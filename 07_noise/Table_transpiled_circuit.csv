@@ -1,0 +1,2 @@
+task,backend,depth,two_qubit_gates,ops,physical_qubits
+DR,fake_torino,169,60,"{'sx': 208, 'rz': 192, 'cz': 60, 'measure': 8, 'barrier': 1}","[29, 36, 48, 51, 52, 32, 31, 30]"
