@@ -1,0 +1,50 @@
+{
+  "DR|ibm_fez|sampler": {
+    "job_id": "dbs281pabdes73fqlskg",
+    "task": "DR",
+    "backend": "ibm_fez",
+    "primitive": "sampler",
+    "shots": 1024,
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "per_fold": null,
+    "n_circuits": 410,
+    "n_qubits": 8,
+    "submitted": "2026-11-14 09:04:07",
+    "depth": 172,
+    "two_qubit_gates": 60,
+    "ops": "{'sx': 211, 'rz': 192, 'cz': 60, 'measure': 8, 'barrier': 1}",
+    "physical_qubits": "[145, 146, 147, 137, 127, 136, 143, 144]",
+    "finished": "2026-11-14 09:09:25",
+    "quantum_seconds": 114
+  },
+  "DME|ibm_fez|sampler": {
+    "job_id": "dbs282mjjaos73ajmrv0",
+    "task": "DME",
+    "backend": "ibm_fez",
+    "primitive": "sampler",
+    "shots": 1024,
+    "folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "per_fold": null,
+    "n_circuits": 410,
+    "n_qubits": 8,
+    "submitted": "2026-11-14 09:04:11",
+    "depth": 172,
+    "two_qubit_gates": 60,
+    "ops": "{'sx': 211, 'rz': 192, 'cz': 60, 'measure': 8, 'barrier': 1}",
+    "physical_qubits": "[145, 146, 147, 137, 127, 136, 143, 144]",
+    "finished": "2026-11-14 09:09:28",
+    "quantum_seconds": 114
+  }
+}
